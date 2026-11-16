@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-paper: #f4f3ef;
+  --color-ink: #1a1b1f;
+  --color-blue: #2f56e6;
+  --color-yellow: #ffd23f;
+  --color-line: #b9b8b2;
+
+  --font-display: 'Archivo', 'Inter', sans-serif;
+  --font-grotesk: 'Space Grotesk', 'Inter', sans-serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-paper text-ink font-sans antialiased;
+  }
+  ::selection {
+    @apply bg-yellow text-ink;
+  }
+}
