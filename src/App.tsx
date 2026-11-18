@@ -4,6 +4,7 @@ import Marquee from './components/Marquee'
 import Numbers from './components/Numbers'
 import Projects from './components/Projects'
 import Services from './components/Services'
+import About from './components/About'
 
 export default function App() {
   return (
@@ -15,6 +16,7 @@ export default function App() {
         <Numbers />
         <Projects />
         <Services />
+        <About />
       </main>
     </>
   )
