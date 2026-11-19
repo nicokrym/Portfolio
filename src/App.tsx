@@ -8,6 +8,9 @@ import About from './components/About'
 import Analytics from './components/Analytics'
 import Process from './components/Process'
 import Stack from './components/Stack'
+import Testimonial from './components/Testimonial'
+import Contact from './components/Contact'
+import Footer from './components/Footer'
 
 export default function App() {
   return (
@@ -23,7 +26,10 @@ export default function App() {
         <Analytics />
         <Process />
         <Stack />
+        <Testimonial />
+        <Contact />
       </main>
+      <Footer />
     </>
   )
 }
