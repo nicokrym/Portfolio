@@ -6,6 +6,8 @@ import Projects from './components/Projects'
 import Services from './components/Services'
 import About from './components/About'
 import Analytics from './components/Analytics'
+import Process from './components/Process'
+import Stack from './components/Stack'
 
 export default function App() {
   return (
@@ -19,6 +21,8 @@ export default function App() {
         <Services />
         <About />
         <Analytics />
+        <Process />
+        <Stack />
       </main>
     </>
   )
