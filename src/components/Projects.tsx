@@ -19,14 +19,14 @@ function Placeholder({ label }: { label: string }) {
 function ProjectCard({ p, index }: { p: Project; index: number }) {
   const dark = p.theme === 'dark'
   const panel = (
-    <div className={`flex flex-col p-8 md:p-12 text-paper ${dark ? 'bg-ink' : 'bg-blue'}`}>
+    <div className={`flex min-w-0 flex-col p-6 sm:p-8 md:p-12 text-paper ${dark ? 'bg-ink' : 'bg-blue'}`}>
       <div className="flex items-start justify-between">
         <span className="font-grotesk text-6xl font-bold leading-none text-yellow">{p.n}</span>
         <span className="font-mono text-[10px] uppercase tracking-wider text-paper/70">
           {p.category}
         </span>
       </div>
-      <h3 className="mt-6 font-grotesk text-7xl font-bold uppercase leading-none tracking-tight md:text-8xl">
+      <h3 className="mt-6 font-grotesk text-5xl font-bold uppercase leading-none tracking-tight sm:text-7xl md:text-8xl">
         {p.name}
       </h3>
       <div className="mt-6 flex flex-wrap gap-2 font-mono text-[10px] font-bold uppercase tracking-wider">
@@ -99,7 +99,7 @@ export default function Projects() {
               className="group grid grid-cols-[3rem_1fr_auto] items-center gap-4 py-6 transition-colors hover:bg-ink/[0.03] md:grid-cols-[4.5rem_1fr_1fr_auto]"
             >
               <span className="font-mono text-[11px] text-blue">{p.n}</span>
-              <span className="font-display text-5xl font-extrabold uppercase tracking-tight transition-transform group-hover:translate-x-2 md:text-6xl">
+              <span className="min-w-0 font-display text-4xl font-extrabold uppercase tracking-tight transition-transform group-hover:translate-x-2 sm:text-5xl md:text-6xl">
                 {p.name}
               </span>
               <span className="hidden max-w-sm text-sm leading-snug md:block">{p.short}</span>

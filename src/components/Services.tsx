@@ -25,7 +25,7 @@ export default function Services() {
           <Reveal as="li" key={s.title} delay={i * 80} className="border-b-2 border-ink/50">
             <div className="group grid grid-cols-[3rem_1fr_auto] items-center gap-4 py-6 md:grid-cols-[4.5rem_1fr_1fr_auto]">
               <span className="font-mono text-[11px] text-blue">0{i + 1}</span>
-              <h3 className="font-display text-4xl font-extrabold uppercase tracking-tight transition-transform group-hover:translate-x-2 md:text-6xl">
+              <h3 className="min-w-0 font-display text-3xl font-extrabold sm:text-4xl uppercase tracking-tight transition-transform group-hover:translate-x-2 md:text-6xl">
                 {s.title}
               </h3>
               <p className="hidden max-w-sm text-sm leading-snug md:block">{s.text}</p>
