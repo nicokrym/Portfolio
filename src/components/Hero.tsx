@@ -43,9 +43,9 @@ export default function Hero() {
             <figure className="relative aspect-[4/2.9] overflow-hidden border-[6px] border-blue bg-ink">
               {photoOk ? (
                 <img
-                  src="/hero.jpg"
+                  src="/hero.webp"
                   alt="Nico Krym con el casco y la camiseta #33 de Corsarios"
-                  className="h-full w-full object-cover"
+                  className="h-full w-full object-cover object-[50%_38%]"
                   onError={() => setPhotoOk(false)}
                 />
               ) : (

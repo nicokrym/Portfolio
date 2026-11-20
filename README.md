@@ -22,7 +22,6 @@ src/
 
 ## Pendientes
 
-- Agregar la foto del hero en `public/hero.jpg`.
 - Reemplazar los placeholders de capturas de C3PO y Restoman.
 - Completar el link de LinkedIn en `src/links.ts`.
 - Confirmar el nombre del testimonio de Bibi's.
