@@ -60,7 +60,7 @@ export default function About() {
       <p className="mt-24 font-mono text-[11px] uppercase tracking-wider text-yellow">
         03 — Sobre mí / Lo que me enseñó el fútbol americano
       </p>
-      <div className="mt-6 grid gap-6 lg:grid-cols-[2fr_1fr]">
+      <div className="mt-8 grid gap-8 lg:grid-cols-[517fr_296fr] lg:gap-[3.5%]">
         <Reveal>
           <Playbook />
         </Reveal>
@@ -69,13 +69,13 @@ export default function About() {
             <Reveal
               key={l.title}
               delay={i * 120}
-              className="flex flex-1 flex-col justify-center border border-paper/40 p-8 transition-colors hover:border-yellow"
+              className="flex flex-1 flex-col border border-paper/70 px-9 py-8 transition-colors hover:border-yellow"
             >
-              <span className="font-mono text-[11px] text-yellow">0{i + 1}</span>
-              <h3 className="mt-5 font-display text-3xl font-extrabold uppercase leading-none tracking-tight">
+              <span className="font-mono text-xs text-yellow">0{i + 1}</span>
+              <h3 className="mt-auto pt-8 font-display text-[clamp(1.6rem,2.3vw,2.1rem)] font-extrabold uppercase leading-[1.05] tracking-tight">
                 {l.title}
               </h3>
-              <p className="mt-4 text-sm leading-relaxed text-paper/75">{l.text}</p>
+              <p className="mt-auto pt-6 text-[15px] leading-relaxed text-paper/80">{l.text}</p>
             </Reveal>
           ))}
         </div>
