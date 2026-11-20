@@ -40,12 +40,12 @@ export default function Hero() {
         <div className="flex flex-col gap-8">
           <div className="relative animate-fade-in [animation-delay:350ms]">
             <div className="absolute -left-3 top-3 h-full w-full bg-yellow" aria-hidden />
-            <figure className="relative aspect-[4/2.9] overflow-hidden border-[6px] border-blue bg-ink">
+            <figure className="relative aspect-[1.44] overflow-hidden border-[6px] border-blue bg-ink">
               {photoOk ? (
                 <img
                   src="/hero.webp"
                   alt="Nico Krym con el casco y la camiseta #33 de Corsarios"
-                  className="h-full w-full object-cover object-[50%_38%]"
+                  className="h-full w-full object-cover object-center"
                   onError={() => setPhotoOk(false)}
                 />
               ) : (
